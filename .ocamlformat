@@ -1,2 +1,4 @@
 version = 0.30.0
-profile = ocamlformat
+profile = janestreet
+break-infix = fit-or-vertical
+margin = 80
